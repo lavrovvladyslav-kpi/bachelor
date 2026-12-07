@@ -1,0 +1,6 @@
+[submodule "Anti-AI"]
+	path = Anti-AI
+	url = https://github.com/asterindex/Anti-AI.git
+[submodule "Bachelor-Requirements"]
+	path = Bachelor-Requirements
+	url = https://github.com/asterindex/Bachelor-Requirements.git
